@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人履歷網站</title>
+
+  <style>
+   body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f3e8ff; /* 淺紫色 */
+  color: #333;
+}
+
+    /* ===== Header ===== */
+   .hero {
+  background: #e5e7eb; /* 淺灰色 */
+  color: #333;
+  padding: 40px 20px;
+}
+
+    .hero-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .profile {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+    }
+
+    .hero-text {
+      text-align: left;
+    }
+
+    /* ===== Section ===== */
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #6c63ff;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+    }
+
+    /* ===== Card ===== */
+    .card {
+      background: white;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      margin-top: 40px;
+    }
+
+    /* ===== RWD ===== */
+    @media (max-width: 600px) {
+      .hero-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        text-align: center;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== Header（照片＋基本資料）===== -->
+<header class="hero">
+  <div class="hero-container">
+
+    <img src="me.jpg" alt="個人照片" class="profile">
+
+    <div class="hero-text">
+      <h1>邱寶儀</h1>
+      <p>個人履歷網站</p>
+      <p><strong>系級：</strong>行銷4B</p>
+      <p><strong>學號：</strong>411026835</p>
+    </div>
+
+  </div>
+</header>
+
+<!-- ===== 職涯測驗 ===== -->
+<section>
+  <h2>職涯測驗結果</h2>
+  <div class="card">
+    <p>透過UCAN測驗，我的興趣較高的職涯類型為：</p>
+    <ul>
+      <li>司法、法律與公共安全</li>
+      <li>休閒與觀光旅遊</li>
+      <li>政府公共事務</li>
+      <li>教育與訓練</li>
+      <li>醫療保健</li>
+      <li>個人及社會服務</li>
+    </ul>
+
+    <p><strong>職業性格：SCI（社會型、事務型、研究型）</strong></p>
+    <p>
+      我具備良好的人際溝通能力、做事細心有條理，並且具備分析與解決問題的能力。
+    </p>
+  </div>
+</section>
+
+<!-- ===== 目標職位 ===== -->
+<section>
+  <h2>目標職位</h2>
+  <div class="card">
+    <p><strong>資訊管理／MIS人員</strong></p>
+    <p>
+      負責公司系統維護、資料管理、協助同事解決電腦問題，並進行資料分析。
+    </p>
+  </div>
+</section>
+
+<!-- ===== 工作內容 ===== -->
+<section>
+  <h2>工作內容分析</h2>
+  <div class="card">
+    <ul>
+      <li>資料整理與系統操作</li>
+      <li>行政與文書處理</li>
+      <li>跨部門溝通協調</li>
+      <li>協助處理系統問題</li>
+      <li>完成主管交辦事項</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 為什麼適合 ===== -->
+<section>
+  <h2>為什麼我適合</h2>
+  <div class="card">
+    <p>我的職業性格為SCI，與此職務高度符合：</p>
+    <ul>
+      <li>社會型：擅長溝通與協助他人</li>
+      <li>事務型：細心、適合資料處理</li>
+      <li>研究型：具分析與解決問題能力</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 自傳履歷 ===== -->
+<section>
+  <h2>自傳履歷</h2>
+  <div class="card">
+    <p>
+      我目前就讀行銷系四年級，對於資訊管理與系統相關工作具有高度興趣。
+      在學期間，我逐漸接觸資訊技術與資料處理，培養了良好的邏輯思考能力與問題解決能力。
+    </p>
+
+    <p>
+      我的個性細心負責，做事有條理，並具備良好的人際溝通能力，
+      能協助他人解決問題，這與MIS職務需要支援使用者及處理系統問題的特性相符。
+    </p>
+
+    <p>
+      未來我希望持續精進資訊相關技能，並透過實習與實務經驗累積，
+      成為一名能夠獨立管理資訊系統的專業MIS人員。
+    </p>
+  </div>
+</section>
+
+<!-- ===== 未來規劃 ===== -->
+<section>
+  <h2>未來規劃</h2>
+  <div class="card">
+    <ul>
+      <li>學習HTML、CSS、JavaScript</li>
+      <li>修習資訊相關課程</li>
+      <li>參加實習累積經驗</li>
+      <li>提升溝通與團隊能力</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 邱寶儀</p>
+</footer>
+
+</body>
+</html>
